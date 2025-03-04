@@ -674,7 +674,7 @@ Returns an array of `FObjectID` entries for all valid objects that are currently
 
 ---
 
-## Summary
+# Summary
 
 - **ObjectTrackerPlugin** is a versatile subsystem for managing `UObject` instances in Unreal Engine. It offers:
 Efficient addition and removal of objects with Gameplay Tags.
